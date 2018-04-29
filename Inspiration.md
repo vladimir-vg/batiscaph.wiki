@@ -1,5 +1,3 @@
-Inspiration
-
 Batiscaph is one of the many attempts to make programming more humane. Here are collected different resources that relevant to visualization, interactive programming. Something from which we may gather inspiration and ideas.
 
 <table>
