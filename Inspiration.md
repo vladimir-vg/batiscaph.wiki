@@ -29,6 +29,16 @@ related code: https://github.com/witheve/eve-experiments
 
   </td>
 </tr>
+<tr>
+  <td width="50%">
+<strong>Hybrid textual and visual functional programming language</strong>
+
+http://www.luna-lang.org/
+https://github.com/luna/luna
+
+<img src="http://visual.software/assets/images/press-kit/window-luna.png" />
+  </td>
+</tr>
 </table>
 
 
