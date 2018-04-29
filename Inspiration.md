@@ -2,40 +2,37 @@ Batiscaph is one of the many attempts to make programming more humane. Here are 
 
 <table>
 <tr valign="top">
-  <td width="33%">
-    Bret Victor &mdash; Inventing on Principle
-    <br />
+  <td width="50%">
+    <p>Bret Victor &mdash; Inventing on Principle</p>
     <a href="https://www.youtube.com/watch?v=PUv66718DII"><img src="https://img.youtube.com/vi/PUv66718DII/0.jpg" /></a>
   </td>
-  <td width="33%">
-    Bret Victor &mdash; Seeing Spaces
-    <br />
+  <td width="50%">
+    <p>Bret Victor &mdash; Seeing Spaces</p>
     <a href="https://www.youtube.com/watch?v=klTjiXjqHrQ"><img src="https://img.youtube.com/vi/klTjiXjqHrQ/0.jpg" /></a>
-  </td>
-  <td width="33%">
-    Bret Victor &mdash; The Future of Programming
-    <br />
-    <a href="https://www.youtube.com/watch?v=8pTEmbeENF4"><img src="https://img.youtube.com/vi/8pTEmbeENF4/0.jpg" /></a>
   </td>
 </tr>
 <tr>
-  <td width="33%">
-<strong>An IDE is not enough</strong>
-
-Some ideas about IDEs and related tradeoffs.
-
-http://alarmingdevelopment.org/?p=680
+  <td width="50%">
+    <p>Bret Victor &mdash; The Future of Programming</p>
+    <a href="https://www.youtube.com/watch?v=8pTEmbeENF4"><img src="https://img.youtube.com/vi/8pTEmbeENF4/0.jpg" /></a>
   </td>
-  <td width="33%">
+  <td width="50%">
 <strong>A Visual History of Eve: 2014 - 2018</strong>
 
-History of brave experiments in programming UI durint development of EVE project
+History of brave experiments in programming UI during development of EVE project
 
 http://futureofcoding.org/essays/eve/
 
 related code: https://github.com/witheve/eve-experiments
-  </td>
-  <td width="33%">
+
+  <img src="http://futureofcoding.org/essays/eve/grid-eve.gif" />
+
   </td>
 </tr>
 </table>
+
+
+# Links
+
+ * [An IDE is not enough](http://alarmingdevelopment.org/?p=680) Some ideas about IDEs and related tradeoffs.
+   
