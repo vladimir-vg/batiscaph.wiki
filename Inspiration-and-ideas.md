@@ -45,4 +45,4 @@ https://github.com/luna/luna
 # Links
 
  * [An IDE is not enough](http://alarmingdevelopment.org/?p=680) Some ideas about IDEs and related tradeoffs.
-   
+ * [http://vpri.org/](http://vpri.org/) Papers published by Viewpoints Research Institute, many interesting ideas to consider.
