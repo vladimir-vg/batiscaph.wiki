@@ -46,3 +46,4 @@ https://github.com/luna/luna
 
  * [An IDE is not enough](http://alarmingdevelopment.org/?p=680) Some ideas about IDEs and related tradeoffs.
  * [http://vpri.org/](http://vpri.org/) Papers published by Viewpoints Research Institute, many interesting ideas to consider.
+ * [Data Visualization Principles: Lessons from Tufte](https://moz.com/blog/data-visualization-principles-lessons-from-tufte).
