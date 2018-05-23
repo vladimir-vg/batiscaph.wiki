@@ -45,5 +45,6 @@ https://github.com/luna/luna
 # Links
 
  * [Language isn’t everything](https://programmingmadecomplicated.wordpress.com/2017/08/13/language-isnt-everything/).
+ * http://futureofcoding.org/
  * [http://vpri.org/](http://vpri.org/) Papers published by Viewpoints Research Institute, many interesting ideas to consider.
  * [Data Visualization Principles: Lessons from Tufte](https://moz.com/blog/data-visualization-principles-lessons-from-tufte).
